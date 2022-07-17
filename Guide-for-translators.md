@@ -1,5 +1,3 @@
-# Guide for translators
-
 If you are interested in helping translate Rallly to other languages, please read this guide first.
 
 ## Before volunteering
