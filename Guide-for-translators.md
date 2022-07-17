@@ -15,7 +15,7 @@ To become a translator you can either send an email to [luke@rallly.co](mailto:l
 * Your name
 * Language you will be translating to
 * Email
-* Github handle (optional: To be credited your as a translator on the project readme)
+* Github handle (optional: To be credited as a translator on the project readme)
 
 Once approved you will receive an invite to submit translations via [crowdin](https://crowdin.com) and you will get access to the private translator channel on discord where you can collaborate with other translators.
 
