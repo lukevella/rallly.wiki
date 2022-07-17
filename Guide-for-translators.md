@@ -4,8 +4,12 @@ If you are interested in helping translate Rallly to other languages, please rea
 
 A few things you should know:
 
+* Every additional language comes with some overhead so for a language to be added there needs to be enough demand for it and enough community support to keep the app translated in that language. Currently there is demand for the app to be translated in the following languages: 
+  * 🇫🇷 French
+  * 🇪🇸 Spanish
+  * 🇩🇪 German
+  * 🇮🇹 Italian
 * Translations will be done through [crowdin](https://crowdin.com). You will receive an invite to create an account and submit translations on this site.
-* Every additional language comes with some overhead so for a language to be added there needs to be enough demand for it and enough community support to keep the app translated in that language. Currently there is demand for the app to be translated in the following languages: 🇫🇷 French, 🇪🇸 Spanish, 🇩🇪 German & 🇮🇹 Italian.
 * This project is actively developed and that means that translations will need to be added and updated regularly. Though it is not required or expected, translators who are able to contribute regularly would be preferred. 
 
 ## Becoming a translator
