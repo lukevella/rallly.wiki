@@ -9,23 +9,18 @@ A few things you should know:
   * 🇪🇸 Spanish
   * 🇩🇪 German
   * 🇮🇹 Italian
-* Translations will be done through [crowdin](https://crowdin.com). You will receive an invite to create an account and submit translations on this site.
+* Translations will be done through [crowdin](https://crowdin.com). You will need to create an account to submit translations.
 * This project is actively developed and that means that translations will need to be added and updated regularly. Though it is not required or expected, translators who are able to contribute regularly would be preferred. 
 
 ## Becoming a translator
 
-To become a translator you can either send an email to [luke@rallly.co](mailto:luke@rallly.co) or join our [discord chat](https://discord.gg/m5UFXavc2C) and send a direct message to @lukevella. You will need to provide the following information:
+To begin you will need to create crowdin account and join the project here: https://crwd.in/rallly 
 
-* Your name
-* Language you will be translating to
-* Email
-* Github handle (optional: To be credited as a translator on the project readme)
-
-Once approved you will receive an invite to submit translations via [crowdin](https://crowdin.com) and you will get access to the private translator channel on discord where you can collaborate with other translators.
+It would be great as well if you can join our [discord chat](https://discord.gg/m5UFXavc2C) so we can collaborate better there. Please make yourself known as a translator to be given access to the translator channel.
 
 ## When translating
 
-Please try to adhere to these rules to get the best results when translating:
+Please try to adhere to these rules to get the best results:
 
 ### Punctuation
 
@@ -65,7 +60,7 @@ Some translations contain tags. They look like this:
 Go to <a>page</a>
 ```
 
-Tags are typically used to change the appearance of some text (ex. bold, italics etc…) or to create a hyperlink. Make sure the tags are not translated and they remain wrapped around the same piece of text.
+Tags are typically used to change the appearance of some text (ex. bold, italics etc…) or to create a hyperlink. The tags should remain wrapped around the same content and should not be translated. The contents between the tags should be translated (unless they are a variable, see above).
 
 ```
 ❌ Gehen Sie zur Seite
