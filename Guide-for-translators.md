@@ -9,6 +9,7 @@ A few things you should know:
   * 🇪🇸 Spanish
   * 🇩🇪 German
   * 🇮🇹 Italian
+* If you would like to see Rallly translated to other languages join our [discord](https://discord.gg/m5UFXavc2C) or send an email to [luke@rallly.co](mailto:luke@rallly.co)
 * Translations will be done through [crowdin](https://crowdin.com). You will need to create an account to submit translations.
 * This project is actively developed and that means that translations will need to be added and updated regularly. Though it is not required or expected, translators who can contribute regularly would be preferred. 
 
