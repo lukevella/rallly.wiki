@@ -31,7 +31,7 @@ Please try to adhere to these rules to get the best results:
 
 ### Punctuation
 
-Pay close attention to how phrases are punctuated where applicable. 
+Pay close attention to how phrases are punctuated. 
 
 ```
 Name:
