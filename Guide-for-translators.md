@@ -46,13 +46,13 @@ If a sentence ends with a period (.) or a colon (:), you will want to include th
 
 ### Variables
 
-Some translations contain variables. They look like this:
+Variables are placeholders for content which can change. They look like this:
 
 ```
 Hi {{name}}, welcome back!
 ```
 
-Variables should not be translated.
+`{{name}}` is a variable which will be replaced with the user's name. Please make sure variables remain unchanged when translating.
 
 ```
 ❌ Salut {{nom}}, bienvenue!
@@ -61,13 +61,13 @@ Variables should not be translated.
 
 ### Tags
 
-Some translations contain tags. They look like this:
+Tags can be used to create a hyperlink or change the appearance of some text (ex. bold, italics etc…). They look like this:
 
 ```
 Go to <a>page</a>
 ```
 
-Tags can be used to create a hyperlink or change the appearance of some text (ex. bold, italics etc…). The tags should remain wrapped around the same content and should not be translated. The contents between the tags should be translated (unless they are a [variable](#variables)).
+The tags should remain wrapped around the same content and should not be translated. The contents between the tags should be translated (unless they are a [variable](#variables)).
 
 ```
 ❌ Gehen Sie zur Seite
