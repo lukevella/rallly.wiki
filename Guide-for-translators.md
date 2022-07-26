@@ -14,6 +14,7 @@ Currently we are accepting translations for the following languages:
   * 🇪🇸 Spanish
   * 🇩🇪 German
   * 🇮🇹 Italian
+  * 🇸🇪 Swedish
 
 If you would like to submit translations in another language please reach out via [discord](https://discord.gg/m5UFXavc2C) or send an email to [luke@rallly.co](mailto:luke@rallly.co).
 
