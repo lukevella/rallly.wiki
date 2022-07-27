@@ -25,7 +25,7 @@ You should still join the project! When new translations are added you will be n
 
 #### What if I don't see my language?
 
-If you don't see your language in Crowdin and would like to submit translations please reach out via [discord](https://discord.gg/m5UFXavc2C) or send an email to [luke@rallly.co](mailto:luke@rallly.co).
+If you don't see your language in Crowdin and would like to submit translations please reach out via [discord](https://discord.gg/uzg4ZcHbuM) or send an email to [luke@rallly.co](mailto:luke@rallly.co).
 
 #### How quickly will my translations get released?
 
@@ -84,4 +84,4 @@ The tags should remain wrapped around the same content and should not be transla
 
 ### Not sure? Ask!
 
-Some translations can be tricky without any context. If you're uncertain about something, please ask in the [discord chat](https://discord.gg/m5UFXavc2C).
+Some translations can be tricky without any context. If you're uncertain about something, please ask in the [discord chat](https://discord.gg/uzg4ZcHbuM).
