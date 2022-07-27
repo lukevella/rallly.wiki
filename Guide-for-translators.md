@@ -1,8 +1,10 @@
 ## Hello!
 
-<img src="https://user-images.githubusercontent.com/676849/180199513-2bb3a960-a191-43fa-957c-e9dcc24465e3.svg" width="300" />
 
 Rallly is made available in different languages through the contributions of its users and the open-source community. We use [crowdin](https://crowdin.com) to make it easy for anyone to submit translations. If you are interested, please read this guide first.
+
+
+<img src="https://user-images.githubusercontent.com/676849/180199513-2bb3a960-a191-43fa-957c-e9dcc24465e3.svg" width="300" />
 
 ## Getting started
 
@@ -13,7 +15,7 @@ Once you've joined the project:
 2. Select a file (each file contains text for different parts of the site)
 3. Start translating!
 
-<img width="500" alt="CleanShot 2022-07-21 at 12 05 59@2x" src="https://user-images.githubusercontent.com/676849/180199933-4e507c8e-0e9a-498a-99c8-a7ad44cb7ded.png">
+<img width="600" alt="CleanShot 2022-07-21 at 12 05 59@2x" src="https://user-images.githubusercontent.com/676849/180199933-4e507c8e-0e9a-498a-99c8-a7ad44cb7ded.png">
 
 ### FAQ 
 
