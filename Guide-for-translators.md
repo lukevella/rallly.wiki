@@ -78,7 +78,7 @@ The tags should remain wrapped around the same content and should not be transla
 ```
 ❌ Gehen Sie zur Seite
 ❌ <a>Gehen Sie zur Seite</a>
-❌ Gehen Sie zur <ä>Seite</ä>
+❌ Gehen Sie zur <a>page</a>
 ✅ Gehen Sie zur <a>Seite</a>
 ```
 
