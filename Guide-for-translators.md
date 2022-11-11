@@ -1,8 +1,7 @@
 ## Hello!
 
 
-Rallly is made available in different languages through the contributions of its users and the open-source community. We use [crowdin](https://crowdin.com) to make it easy for anyone to submit translations. If you are interested, please read this guide first.
-
+Rallly is made available in different languages by volunteer translators. Translations can be submitted through [crowdin](https://crwd.in/rallly). Submitting translations is super easy and doesn't require any coding skills.
 
 <img src="https://user-images.githubusercontent.com/676849/180199513-2bb3a960-a191-43fa-957c-e9dcc24465e3.svg" width="300" />
 
