@@ -6,7 +6,7 @@ Rallly is made available in different languages by volunteer translators. Transl
 ## Table of Contents
 
 - [Getting Started](#getting-started)
-- [General Tips](#general-tips)
+- [Tips for translators](#tips-for-translators)
   - [Punctuation](#punctuation)
   - [Variables](#variables)
   - [Tags](#tags)
@@ -29,9 +29,9 @@ Once you've joined the project:
 
 <img width="600" alt="CleanShot 2022-07-21 at 12 05 59@2x" src="https://user-images.githubusercontent.com/676849/180199933-4e507c8e-0e9a-498a-99c8-a7ad44cb7ded.png">
 
-## General Tips
+## Tips for translators
 
-Please try to adhere to these rules to get the best results:
+Here are a few things to keep in mind when translating.
 
 ### Punctuation
 
