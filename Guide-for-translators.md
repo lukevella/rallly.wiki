@@ -20,7 +20,7 @@ Once you've joined the project:
 
 #### What if my language is already translated?
 
-You should still join the project! When new translations are added you will be notified to help translate them.
+You should still join the Crowdin project. When new translations are added you will be notified to help translate them.
 
 #### What if I don't see my language?
 
