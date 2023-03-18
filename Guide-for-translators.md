@@ -1,11 +1,24 @@
-## Hello!
-
-
 Rallly is made available in different languages by volunteer translators. Translations can be submitted through [crowdin](https://crwd.in/rallly). Submitting translations is super easy and doesn't require any coding skills.
 
 <img src="https://user-images.githubusercontent.com/676849/180199513-2bb3a960-a191-43fa-957c-e9dcc24465e3.svg" width="300" />
 
-## Getting started
+
+## Table of Contents
+
+- [Getting Started](#getting-started)
+- [General Tips](#general-tips)
+  - [Punctuation](#punctuation)
+  - [Variables](#variables)
+  - [Tags](#tags)
+  - [Plurals](#plurals)
+  - [Register](#register)
+- [FAQ](#faq)
+  - [What if my language is already translated?](#what-if-my-language-is-already-translated)
+  - [What if I don't see my language?](#what-if-i-dont-see-my-language)
+  - [How quickly will my translations get released?](#how-quickly-will-my-translations-get-released)
+- [Contact](#contact)
+
+## Getting Started
 
 The first thing you need to do is [create a crowdin account](https://accounts.crowdin.com/register). Crowdin offers a user-friendly interface to submit translations. Once you have an account you can join the project here: https://crwd.in/rallly
 
@@ -16,21 +29,7 @@ Once you've joined the project:
 
 <img width="600" alt="CleanShot 2022-07-21 at 12 05 59@2x" src="https://user-images.githubusercontent.com/676849/180199933-4e507c8e-0e9a-498a-99c8-a7ad44cb7ded.png">
 
-### FAQ 
-
-#### What if my language is already translated?
-
-You should still join the Crowdin project. When new translations are added you will be notified to help translate them.
-
-#### What if I don't see my language?
-
-If you don't see your language in Crowdin and would like to submit translations please reach out via [discord](https://discord.gg/uzg4ZcHbuM) or send an email to [luke@rallly.co](mailto:luke@rallly.co).
-
-#### How quickly will my translations get released?
-
-Usually, this is done within a few hours of submitting your translations. This is because Crowdin will check for updates once every hour and the updates need to be manually approved.
-
-## When translating
+## General Tips
 
 Please try to adhere to these rules to get the best results:
 
@@ -105,10 +104,24 @@ Other possible suffixes you might encounter are `_zero`, `_two`, `_few`, and `_m
 
 For languages that have different registers (informal vs. formal), the general advise is to use an **informal** register. However, there may be exceptions for certain languages so if you are not sure please [reach out](#contact).
 
+## FAQ 
+
+### What if my language is already translated?
+
+You should still join the Crowdin project. When new translations are added you will be notified to help translate them.
+
+### What if I don't see my language?
+
+If you don't see your language in Crowdin and would like to submit translations [please reach out](#contact).
+
+### How quickly will my translations get released?
+
+Usually, this is done within a few hours of submitting your translations. This is because Crowdin will check for updates once every hour and the updates need to be manually approved.
+
 ## Contact
 
-If you have an questions you can reach out using one of the follow methods:
+If you have an questions you can reach out using one of the following methods:
 
-* [Discord](https://discord.gg/uzg4ZcHbuM) (recommended)
-* [Email](mailto:support@rallly.co)
+* [Discord](https://discord.gg/uzg4ZcHbuM) _(recommended)_
 * [Github Discussions](https://github.com/lukevella/rallly/discussions)
+* [Email](mailto:support@rallly.co)
