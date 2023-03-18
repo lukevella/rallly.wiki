@@ -101,6 +101,14 @@ Other possible suffixes you might encounter are `_zero`, `_two`, `_few`, and `_m
 "participantCount_other": "{{count}} participants
 ```
 
-### Questions?
+### Register
 
-Some translations can be tricky without any context. If you're uncertain about something, please ask in the [discord chat](https://discord.gg/uzg4ZcHbuM).
+For languages that have different registers (informal vs. formal), the general advise is to use an **informal** register. However, there may be exceptions for certain languages so if you are not sure please [reach out](#contact).
+
+## Contact
+
+If you have an questions you can reach out using one of the follow methods:
+
+* [Discord](https://discord.gg/uzg4ZcHbuM) (recommended)
+* [Email](mailto:support@rallly.co)
+* [Github Discussions](https://github.com/lukevella/rallly/discussions)
