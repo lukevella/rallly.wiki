@@ -1,3 +1,3 @@
-## ✋ This page has moved
+### ✋ This page has moved
 
 Check out the new support documentation for information about [becoming a translator](https://support.rallly.co/become-a-translator).
